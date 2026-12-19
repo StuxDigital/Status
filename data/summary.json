@@ -1,45 +1,49 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1797677605,
+ "updated": 1797685687,
  "name": "Stux.Digital Status",
- "status": "up",
+ "status": "partial",
  "monitors": [
   {
    "slug": "stux-digital",
    "name": "Stux.Digital",
    "url": "https://stux.digital/",
-   "status": "up",
-   "code": 200,
-   "ms": 516,
-   "checked_at": 1797677605,
+   "status": "down",
+   "code": 401,
+   "ms": 200,
+   "checked_at": 1797685682,
    "last_change": {
-    "at": 1797676704,
-    "from": "down",
-    "to": "up"
+    "at": 1797685682,
+    "from": "up",
+    "to": "down"
    },
    "uptime": {
-    "24h": 60.0,
-    "7d": 86.577,
-    "30d": 95.025,
-    "90d": 98.345,
-    "all": 98.345
+    "24h": 58.536,
+    "7d": 85.616,
+    "30d": 94.827,
+    "90d": 98.295,
+    "all": 98.295
    },
    "avg_ms": {
     "24h": 288,
-    "7d": 341,
-    "30d": 389,
+    "7d": 343,
+    "30d": 391,
     "90d": 449,
     "all": 449
    },
    "totals": {
-    "checks": 1994,
+    "checks": 1995,
     "available": 1961,
     "ms_sum": 880007,
     "ms_n": 1961,
     "first": 1791482184
    },
-   "incident": null
+   "incident": {
+    "number": 18,
+    "url": "https://github.com/StuxDigital/Status/issues/18",
+    "opened": 1797685682
+   }
   },
   {
    "slug": "stux-digital-clients",
@@ -47,8 +51,8 @@
    "url": "https://clients.stux.digital/",
    "status": "up",
    "code": 200,
-   "ms": 183,
-   "checked_at": 1797677605,
+   "ms": 268,
+   "checked_at": 1797685682,
    "last_change": {
     "at": 1794005991,
     "from": null,
@@ -62,17 +66,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 102,
-    "7d": 134,
+    "24h": 106,
+    "7d": 133,
     "30d": 153,
     "90d": 159,
     "all": 159
    },
    "totals": {
-    "checks": 920,
-    "available": 920,
-    "ms_sum": 146212,
-    "ms_n": 920,
+    "checks": 921,
+    "available": 921,
+    "ms_sum": 146480,
+    "ms_n": 921,
     "first": 1794005991
    },
    "incident": null
@@ -83,8 +87,8 @@
    "url": "https://clientpage.stux.digital/",
    "status": "up",
    "code": 200,
-   "ms": 179,
-   "checked_at": 1797677605,
+   "ms": 262,
+   "checked_at": 1797685682,
    "last_change": {
     "at": 1794005991,
     "from": null,
@@ -98,17 +102,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 115,
+    "24h": 119,
     "7d": 147,
-    "30d": 158,
+    "30d": 159,
     "90d": 160,
     "all": 160
    },
    "totals": {
-    "checks": 920,
-    "available": 920,
-    "ms_sum": 146907,
-    "ms_n": 920,
+    "checks": 921,
+    "available": 921,
+    "ms_sum": 147169,
+    "ms_n": 921,
     "first": 1794005991
    },
    "incident": null
@@ -119,8 +123,8 @@
    "url": "https://soonpage.stux.digital/",
    "status": "up",
    "code": 200,
-   "ms": 307,
-   "checked_at": 1797677605,
+   "ms": 304,
+   "checked_at": 1797685682,
    "last_change": {
     "at": 1794005991,
     "from": null,
@@ -134,17 +138,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 117,
-    "7d": 142,
-    "30d": 155,
+    "24h": 122,
+    "7d": 141,
+    "30d": 156,
     "90d": 160,
     "all": 160
    },
    "totals": {
-    "checks": 920,
-    "available": 920,
-    "ms_sum": 147242,
-    "ms_n": 920,
+    "checks": 921,
+    "available": 921,
+    "ms_sum": 147546,
+    "ms_n": 921,
     "first": 1794005991
    },
    "incident": null
@@ -155,8 +159,8 @@
    "url": "https://maintenancepage.stux.digital/",
    "status": "up",
    "code": 200,
-   "ms": 193,
-   "checked_at": 1797677605,
+   "ms": 269,
+   "checked_at": 1797685682,
    "last_change": {
     "at": 1794005991,
     "from": null,
@@ -170,17 +174,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 115,
-    "7d": 143,
+    "24h": 118,
+    "7d": 144,
     "30d": 158,
-    "90d": 159,
-    "all": 159
+    "90d": 160,
+    "all": 160
    },
    "totals": {
-    "checks": 920,
-    "available": 920,
-    "ms_sum": 146653,
-    "ms_n": 920,
+    "checks": 921,
+    "available": 921,
+    "ms_sum": 146922,
+    "ms_n": 921,
     "first": 1794005991
    },
    "incident": null
@@ -191,8 +195,8 @@
    "url": "https://global.media.stux.digital/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 129,
-   "checked_at": 1797677605,
+   "ms": 422,
+   "checked_at": 1797685682,
    "last_change": {
     "at": 1791482184,
     "from": null,
@@ -206,17 +210,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 189,
-    "7d": 225,
+    "24h": 195,
+    "7d": 221,
     "30d": 230,
     "90d": 291,
     "all": 291
    },
    "totals": {
-    "checks": 1994,
-    "available": 1994,
-    "ms_sum": 579347,
-    "ms_n": 1994,
+    "checks": 1995,
+    "available": 1995,
+    "ms_sum": 579769,
+    "ms_n": 1995,
     "first": 1791482184
    },
    "incident": null
@@ -224,7 +228,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 40,
-  "every": 1911
+  "checks": 41,
+  "every": 2065
  }
 }
