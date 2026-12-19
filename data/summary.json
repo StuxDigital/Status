@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1797685990,
+ "updated": 1797686287,
  "name": "Stux.Digital Status",
  "status": "partial",
  "monitors": [
@@ -11,19 +11,19 @@
    "url": "https://stux.digital/",
    "status": "down",
    "code": 401,
-   "ms": 3457,
-   "checked_at": 1797685983,
+   "ms": 208,
+   "checked_at": 1797686283,
    "last_change": {
     "at": 1797685682,
     "from": "up",
     "to": "down"
    },
    "uptime": {
-    "24h": 57.142,
-    "7d": 85.034,
-    "30d": 94.664,
-    "90d": 98.246,
-    "all": 98.246
+    "24h": 55.813,
+    "7d": 84.459,
+    "30d": 94.501,
+    "90d": 98.197,
+    "all": 98.197
    },
    "avg_ms": {
     "24h": 288,
@@ -33,7 +33,7 @@
     "all": 449
    },
    "totals": {
-    "checks": 1996,
+    "checks": 1997,
     "available": 1961,
     "ms_sum": 880007,
     "ms_n": 1961,
@@ -51,8 +51,8 @@
    "url": "https://clients.stux.digital/",
    "status": "up",
    "code": 200,
-   "ms": 43,
-   "checked_at": 1797685983,
+   "ms": 132,
+   "checked_at": 1797686283,
    "last_change": {
     "at": 1794005991,
     "from": null,
@@ -66,17 +66,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 104,
+    "24h": 105,
     "7d": 133,
     "30d": 153,
     "90d": 159,
     "all": 159
    },
    "totals": {
-    "checks": 922,
-    "available": 922,
-    "ms_sum": 146523,
-    "ms_n": 922,
+    "checks": 923,
+    "available": 923,
+    "ms_sum": 146655,
+    "ms_n": 923,
     "first": 1794005991
    },
    "incident": null
@@ -87,8 +87,8 @@
    "url": "https://clientpage.stux.digital/",
    "status": "up",
    "code": 200,
-   "ms": 42,
-   "checked_at": 1797685983,
+   "ms": 129,
+   "checked_at": 1797686283,
    "last_change": {
     "at": 1794005991,
     "from": null,
@@ -109,10 +109,10 @@
     "all": 160
    },
    "totals": {
-    "checks": 922,
-    "available": 922,
-    "ms_sum": 147211,
-    "ms_n": 922,
+    "checks": 923,
+    "available": 923,
+    "ms_sum": 147340,
+    "ms_n": 923,
     "first": 1794005991
    },
    "incident": null
@@ -123,8 +123,8 @@
    "url": "https://soonpage.stux.digital/",
    "status": "up",
    "code": 200,
-   "ms": 49,
-   "checked_at": 1797685983,
+   "ms": 139,
+   "checked_at": 1797686283,
    "last_change": {
     "at": 1794005991,
     "from": null,
@@ -145,10 +145,10 @@
     "all": 160
    },
    "totals": {
-    "checks": 922,
-    "available": 922,
-    "ms_sum": 147595,
-    "ms_n": 922,
+    "checks": 923,
+    "available": 923,
+    "ms_sum": 147734,
+    "ms_n": 923,
     "first": 1794005991
    },
    "incident": null
@@ -159,8 +159,8 @@
    "url": "https://maintenancepage.stux.digital/",
    "status": "up",
    "code": 200,
-   "ms": 42,
-   "checked_at": 1797685983,
+   "ms": 121,
+   "checked_at": 1797686283,
    "last_change": {
     "at": 1794005991,
     "from": null,
@@ -174,17 +174,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 116,
+    "24h": 117,
     "7d": 144,
     "30d": 158,
     "90d": 159,
     "all": 159
    },
    "totals": {
-    "checks": 922,
-    "available": 922,
-    "ms_sum": 146964,
-    "ms_n": 922,
+    "checks": 923,
+    "available": 923,
+    "ms_sum": 147085,
+    "ms_n": 923,
     "first": 1794005991
    },
    "incident": null
@@ -195,8 +195,8 @@
    "url": "https://global.media.stux.digital/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 85,
-   "checked_at": 1797685983,
+   "ms": 71,
+   "checked_at": 1797686283,
    "last_change": {
     "at": 1791482184,
     "from": null,
@@ -210,17 +210,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 192,
-    "7d": 220,
+    "24h": 189,
+    "7d": 219,
     "30d": 230,
-    "90d": 291,
-    "all": 291
+    "90d": 290,
+    "all": 290
    },
    "totals": {
-    "checks": 1996,
-    "available": 1996,
-    "ms_sum": 579854,
-    "ms_n": 1996,
+    "checks": 1997,
+    "available": 1997,
+    "ms_sum": 579925,
+    "ms_n": 1997,
     "first": 1791482184
    },
    "incident": null
@@ -228,7 +228,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 42,
-  "every": 2022
+  "checks": 43,
+  "every": 1981
  }
 }
