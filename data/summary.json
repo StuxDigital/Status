@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1798325089,
+ "updated": 1798325389,
  "name": "Stux.Digital Status",
  "status": "up",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://stux.digital/",
    "status": "up",
    "code": 200,
-   "ms": 157,
-   "checked_at": 1798325089,
+   "ms": 221,
+   "checked_at": 1798325389,
    "last_change": {
     "at": 1798193732,
     "from": "down",
@@ -20,23 +20,23 @@
    },
    "uptime": {
     "24h": 100.0,
-    "7d": 92.951,
-    "30d": 93.721,
-    "90d": 97.634,
-    "all": 97.634
+    "7d": 92.982,
+    "30d": 93.73,
+    "90d": 97.636,
+    "all": 97.636
    },
    "avg_ms": {
-    "24h": 340,
-    "7d": 354,
+    "24h": 341,
+    "7d": 353,
     "30d": 351,
     "90d": 439,
     "all": 439
    },
    "totals": {
-    "checks": 2241,
-    "available": 2188,
-    "ms_sum": 959860,
-    "ms_n": 2188,
+    "checks": 2242,
+    "available": 2189,
+    "ms_sum": 960081,
+    "ms_n": 2189,
     "first": 1791482184
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://clients.stux.digital/",
    "status": "up",
    "code": 200,
-   "ms": 137,
-   "checked_at": 1798325089,
+   "ms": 138,
+   "checked_at": 1798325389,
    "last_change": {
     "at": 1794005991,
     "from": null,
@@ -63,16 +63,16 @@
    },
    "avg_ms": {
     "24h": 182,
-    "7d": 163,
+    "7d": 162,
     "30d": 152,
     "90d": 159,
     "all": 159
    },
    "totals": {
-    "checks": 1167,
-    "available": 1167,
-    "ms_sum": 185847,
-    "ms_n": 1167,
+    "checks": 1168,
+    "available": 1168,
+    "ms_sum": 185985,
+    "ms_n": 1168,
     "first": 1794005991
    },
    "incident": null
@@ -83,8 +83,8 @@
    "url": "https://clientpage.stux.digital/",
    "status": "up",
    "code": 200,
-   "ms": 92,
-   "checked_at": 1798325089,
+   "ms": 246,
+   "checked_at": 1798325389,
    "last_change": {
     "at": 1794005991,
     "from": null,
@@ -98,17 +98,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 154,
+    "24h": 157,
     "7d": 164,
     "30d": 158,
     "90d": 160,
     "all": 160
    },
    "totals": {
-    "checks": 1167,
-    "available": 1167,
-    "ms_sum": 186716,
-    "ms_n": 1167,
+    "checks": 1168,
+    "available": 1168,
+    "ms_sum": 186962,
+    "ms_n": 1168,
     "first": 1794005991
    },
    "incident": null
@@ -119,8 +119,8 @@
    "url": "https://soonpage.stux.digital/",
    "status": "up",
    "code": 200,
-   "ms": 118,
-   "checked_at": 1798325089,
+   "ms": 162,
+   "checked_at": 1798325389,
    "last_change": {
     "at": 1794005991,
     "from": null,
@@ -134,17 +134,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 135,
+    "24h": 131,
     "7d": 158,
     "30d": 154,
     "90d": 159,
     "all": 159
    },
    "totals": {
-    "checks": 1167,
-    "available": 1167,
-    "ms_sum": 185805,
-    "ms_n": 1167,
+    "checks": 1168,
+    "available": 1168,
+    "ms_sum": 185967,
+    "ms_n": 1168,
     "first": 1794005991
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://maintenancepage.stux.digital/",
    "status": "up",
    "code": 200,
-   "ms": 85,
-   "checked_at": 1798325089,
+   "ms": 132,
+   "checked_at": 1798325389,
    "last_change": {
     "at": 1794005991,
     "from": null,
@@ -177,10 +177,10 @@
     "all": 159
    },
    "totals": {
-    "checks": 1167,
-    "available": 1167,
-    "ms_sum": 185543,
-    "ms_n": 1167,
+    "checks": 1168,
+    "available": 1168,
+    "ms_sum": 185675,
+    "ms_n": 1168,
     "first": 1794005991
    },
    "incident": null
@@ -191,8 +191,8 @@
    "url": "https://global.media.stux.digital/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 241,
-   "checked_at": 1798325089,
+   "ms": 206,
+   "checked_at": 1798325389,
    "last_change": {
     "at": 1791482184,
     "from": null,
@@ -213,10 +213,10 @@
     "all": 282
    },
    "totals": {
-    "checks": 2241,
-    "available": 2241,
-    "ms_sum": 631008,
-    "ms_n": 2241,
+    "checks": 2242,
+    "available": 2242,
+    "ms_sum": 631214,
+    "ms_n": 2242,
     "first": 1791482184
    },
    "incident": null
