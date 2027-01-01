@@ -1,3 +1,4 @@
 {"monitor":"stux-digital-clients","month":"2027-01","fields":["t","status","code","ms"],"checks":[
-[1798762714,"up",200,296]
+[1798762714,"up",200,296],
+[1798763015,"up",200,179]
 ]}
